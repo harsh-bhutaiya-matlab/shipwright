@@ -4,7 +4,7 @@ Shipwright is a Claude Code plugin for a team development workflow that works in
 
 Shipwright is MIT licensed (see `LICENSE`). It is a fork of [superpowers](https://github.com/obra/superpowers) 7.0.2 by Jesse Vincent (MIT), whose copyright notice `LICENSE` keeps. See `UPSTREAM.md` for what was taken and what changed.
 
-Design: `docs/superpowers/specs/2026-11-24-shipwright-design.md`. Progress and decisions: `docs/tracker.md`.
+What each release added: `CHANGELOG.md`.
 
 ## Install
 
@@ -18,7 +18,7 @@ From the local folder (no push needed):
 From your own GitHub, if you push the repo there (for use on other machines):
 
 ```
-/plugin marketplace add harsh-bhutaiya/shipwright
+/plugin marketplace add harsh-bhutaiya-matlab/shipwright
 /plugin install shipwright@shipwright
 ```
 
